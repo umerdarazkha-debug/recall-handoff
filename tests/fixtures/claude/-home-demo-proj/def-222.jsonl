@@ -1,0 +1,2 @@
+{"type": "user", "timestamp": "2026-11-15T10:00:00Z", "sessionId": "def-222", "cwd": "/home/demo/site", "uuid": "u-2026-11-15T10:00:00Z", "message": {"role": "user", "content": "Draft the pricing page copy for the Ayesha Traders template pack."}}
+{"type": "assistant", "timestamp": "2026-11-15T10:00:30Z", "sessionId": "def-222", "cwd": "/home/demo/site", "uuid": "u-2026-11-15T10:00:30Z", "message": {"role": "assistant", "content": "Here is a draft. Going with the annual plan first, then monthly."}}
